@@ -25,7 +25,7 @@ bytes, entered in the [make.fun bounty tiny-checkers-01-run-20261201](https://ma
 
 `main.py` is a compressed payload (zlib + base85) with a one-line unpacker:
 the unpacked engine is ~7.4 KB of minified Python, the committed file is
-3,445 bytes — under the 4,096-byte cap. The whole repo is 6,988 bytes,
+3,447 bytes — under the 4,096-byte cap. The whole repo is 7,511 bytes,
 under 8,192.
 
 ## Measured strength (practice trials, live pass)
